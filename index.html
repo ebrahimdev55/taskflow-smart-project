@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Project Management</title>
+    <!-- FontAwesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-layer-group"></i> TaskFlow</a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-btns">
+                <a href="#" class="btn btn-text">Sign In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <span class="badge">✨ New: AI Workflow Automation 2.0</span>
+            <h1>Manage Projects Smarter, <br><span class="gradient-text">Deliver Faster</span></h1>
+            <p>TaskFlow brings all your tasks, team members, and tools together in one intuitive AI-powered platform.</p>
+            <div class="hero-actions">
+                <a href="#pricing" class="btn btn-primary btn-large">Start Free Trial <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#" class="btn btn-secondary btn-large"><i class="fa-solid fa-play"></i> Watch Demo</a>
+            </div>
+            <div class="hero-preview">
+                <div class="preview-card">
+                    <div class="preview-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="preview-body">
+                        <i class="fa-solid fa-chart-line preview-icon"></i>
+                        <p>Dashboard Preview - Real-time Analytics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Everything you need to scale</h2>
+                <p>Powerful features designed to boost your team's productivity without the complexity.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>AI Automation</h3>
+                    <p>Automate repetitive tasks and workflow triggers with smart AI suggestions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-users"></i></div>
+                    <h3>Team Collaboration</h3>
+                    <p>Real-time comments, task assignments, and file sharing in one central hub.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Track project velocity, deadlines, and team performance with interactive charts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Simple, transparent pricing</h2>
+                <p>Choose the plan that fits your team size and goals.</p>
+                
+                <!-- Toggle Switch -->
+                <div class="pricing-toggle">
+                    <span>Monthly</span>
+                    <label class="switch">
+                        <input type="checkbox" id="pricing-checkbox">
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Yearly <span class="save-badge">Save 20%</span></span>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Starter Plan -->
+                <div class="price-card">
+                    <h3>Starter</h3>
+                    <p class="plan-desc">For freelancers and individuals.</p>
+                    <div class="price"><span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="period">/mo</span></div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check"></i> Up to 3 Projects</li>
+                        <li><i class="fa-solid fa-check"></i> Basic AI Features</li>
+                        <li><i class="fa-solid fa-check"></i> 5GB Cloud Storage</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary full-width">Get Started</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="price-card popular">
+                    <div class="popular-tag">Most Popular</div>
+                    <h3>Pro</h3>
+                    <p class="plan-desc">For growing teams and startups.</p>
+                    <div class="price"><span class="currency">$</span><span class="amount" data-monthly="29" data-yearly="23">29</span><span class="period">/mo</span></div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check"></i> Unlimited Projects</li>
+                        <li><i class="fa-solid fa-check"></i> Full AI Automation</li>
+                        <li><i class="fa-solid fa-check"></i> 100GB Storage</li>
+                        <li><i class="fa-solid fa-check"></i> Priority Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary full-width">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Can I cancel my subscription anytime? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel or downgrade your plan at any time from your account settings with no hidden fees.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is there a free trial available? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>We offer a 14-day free trial for our Pro plan with full access to all premium features.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 TaskFlow Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
